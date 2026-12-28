@@ -40,6 +40,9 @@ If you would like to run or build Crispy Launcher locally from source, follow th
 
 ### Quickstart
 
+
+![Downloads](https://img.shields.io/github/downloads/OWNER/REPO/total)
+
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/Web-mc1/crispyLauncher.git](https://github.com/Web-mc1/crispyLauncher.git)
