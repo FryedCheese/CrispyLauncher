@@ -79,6 +79,14 @@ radial-gradient(ellipse 50% 45% at 100% 100%,rgba(179,58,18,.22),transparent 70%
 .tabs section{min-height:0!important;padding:32px 24px!important}
 .tabs #top{padding:64px 24px 40px!important}
 footer{padding:24px 20px!important}
+body::before{background:#140F09!important}
+.tabs section{background:transparent!important}
+.tabs #top,.tabs #preview,.tabs #how,.tabs #download,.tabs #faq{background:transparent!important}
+.fl-btn,.fl-btn:hover{box-shadow:none;border:0}
+#preview div{box-shadow:none!important}
+#preview a[href="#download"]{background:#C97A3D!important}
+h1 span:last-child{background:none!important;color:inherit!important;padding:0!important}
+footer{background:#0F0B07!important}
 </style></head><body>
 <aside id="side"><div class="brand">🧀 <span>Crispy Launcher</span></div><nav><a class="tab" href="#top"><i class="fa-solid fa-house"></i><span>Home</span></a><a class="tab" href="#preview"><i class="fa-solid fa-display"></i><span>Preview</span></a><a class="tab" href="#how"><i class="fa-solid fa-circle-info"></i><span>About</span></a><a class="tab" href="#download"><i class="fa-solid fa-download"></i><span>Download</span></a><a class="tab" href="#faq"><i class="fa-solid fa-circle-question"></i><span>FAQ</span></a><a class="tab" href="https://discord.gg/bgW2nAw7rm" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span>Discord</span></a></nav></aside>
 
@@ -86,13 +94,13 @@ footer{padding:24px 20px!important}
 <div class="dot-grid" style="position:absolute;inset:0;opacity:.25;pointer-events:none"></div>
 <div style="position:relative;max-width:960px;margin:0 auto;text-align:center">
 <h1 style="font-size:46px;line-height:1.15;font-weight:800;letter-spacing:-.03em"><span style="display:block;margin-bottom:6px">I got tired of</span><span style="background:#C97A3D;color:#140F09;padding:2px 10px;border-radius:4px;display:inline-block">launcher bugs.</span></h1>
-<p style="color:#C9B99A;line-height:1.65;margin:18px auto 0;max-width:720px">Crispy Launcher is my little Minecraft launcher. Manage instances, add mods from Modrinth, launch — done. No ads, no paying walls. Written by me, in my free time.</p>
+<p style="color:#C9B99A;line-height:1.65;margin:18px auto 0;max-width:720px">Crispy is my little Minecraft launcher. Manage instances, add mods from Modrinth, and launch. No ads, no paying walls. Written by me, in my free time.</p>
 <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px">
 <a id="primary-download-btn" data-os="win" href="https://github.com/FryedCheese/CrispyLauncher/releases/latest" class="dl fl-btn" style="padding:14px 20px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-size:15px"><i class="fa-brands fa-windows" style=""></i> Download for Windows <span style="font-size:11px;background:rgba(0,0,0,.15);padding:4px 7px;border-radius:999px">Latest</span></a>
 <a id="secondary-download-btn" data-os="linux" href="https://github.com/FryedCheese/CrispyLauncher/releases/latest" class="dl fl-btn2" style="padding:14px 20px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-size:15px"><i class="fa-brands fa-linux" style="color:#C97A3D"></i> Linux .AppImage</a>
 <a href="#preview" class="fl-btn2" style="padding:14px 20px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-size:15px"><i class="fa-solid fa-play" style=""></i> See it</a></div>
 <div style="margin-top:14px;font-size:12px;color:#A89A86;display:flex;justify-content:center;gap:14px;flex-wrap:wrap"><span id="detected-os"></span><a id="dl-win-link" data-os="win" href="https://github.com/FryedCheese/CrispyLauncher/releases/latest" class="dl " style="color:#C97A3D">Windows .exe</a><a id="dl-linux-link" data-os="linux" href="https://github.com/FryedCheese/CrispyLauncher/releases/latest" class="dl " style="color:#C97A3D">Linux .AppImage</a></div>
-<p style="margin-top:14px;font-size:12px;color:#7A6B58">Free proprietary build • Windows 10/11 + Linux • Java 17+ auto-installed per instance • Microsoft sign-in</p>
+<p style="margin-top:14px;font-size:12px;color:#7A6B58">Free for Windows 10/11 and Linux. Java is installed for you, and you sign in with Microsoft.</p>
 </div></section>
 
 <section id="preview" style="padding:8px 16px 56px;background:#0F0B07"><div style="max-width:1040px;margin:0 auto">
@@ -106,15 +114,15 @@ footer{padding:24px 20px!important}
 <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.15),transparent 40%,rgba(0,0,0,.55))"></div>
 <div style="position:relative;display:flex;justify-content:space-between;padding:12px 14px"><b style="color:#C97A3D;font-size:13px">Crispy Launcher</b><span style="background:#171208;border:2px solid #3A2C1C;border-radius:99px;padding:5px 12px;font-weight:700;font-size:13px"><span style="color:#2BCE6D">●</span> Online</span></div>
 <div style="position:relative;padding:16px 20px 20px;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap">
-<div style="background:rgba(23,18,8,.92);border:2px solid #3A2C1C;border-radius:8px;padding:12px 14px;width:250px"><div style="font-size:10px;font-weight:800;color:#C97A3D">EXAMPLE — REAL UI</div><p style="font-size:12px;color:#C9B99A;margin-top:8px">This is how it looks in-game. Your instances live under <b style="color:#F5EAD6">Instances</b>. Tap Play to launch.</p>
+<div style="background:rgba(23,18,8,.92);border:2px solid #3A2C1C;border-radius:8px;padding:12px 14px;width:250px"><div style="font-size:10px;font-weight:800;color:#C97A3D">Example</div><p style="font-size:12px;color:#C9B99A;margin-top:8px">This is how it looks in-game. Your instances live under <b style="color:#F5EAD6">Instances</b>. Tap Play to launch.</p>
 <div style="display:flex;gap:6px;margin-top:10px"><span style="background:#C97A3D;color:#140F09;font-weight:800;font-size:11px;padding:5px 9px;border-radius:6px">Play</span><span style="border:2px solid #35261A;color:#C9B99A;font-weight:700;font-size:11px;padding:5px 9px;border-radius:6px">Store</span><span style="border:2px solid #35261A;color:#C9B99A;font-weight:700;font-size:11px;padding:5px 9px;border-radius:6px">Downloads</span></div></div>
-<div style="margin-left:auto;text-align:right"><span style="background:rgba(0,0,0,.55);color:#C97A3D;font-size:10px;font-weight:800;padding:4px 8px;border-radius:99px">LATEST MODPACK</span><div style="font-size:28px;font-weight:800;color:#fff;margin-top:6px">Example instance</div><div style="font-size:12px;font-weight:600">Fabric • 26.2 • Played 20 min</div>
+<div style="margin-left:auto;text-align:right"><span style="background:rgba(0,0,0,.55);color:#C97A3D;font-size:10px;font-weight:800;padding:4px 8px;border-radius:99px">Latest modpack</span><div style="font-size:28px;font-weight:800;color:#fff;margin-top:6px">Example instance</div><div style="font-size:12px;font-weight:600">Fabric • 26.2 • Played 20 min</div>
 <a href="#download" style="margin-top:10px;display:inline-flex;background:linear-gradient(90deg,#C97A3D,#B33A12);color:#140F09;font-weight:800;padding:11px 28px;border-radius:8px">Launch</a></div></div></div></div>
-<p style="font-size:12px;color:#7A6B58;margin-top:14px;text-align:center">That's the real sidebar + Play screen. Not a render — same colors as the app.</p>
+<p style="font-size:12px;color:#7A6B58;margin-top:14px;text-align:center">The Play screen.</p>
 </div></section>
 
 <section id="how" style="padding:48px 16px;border-top:2px solid #35261A"><div style="max-width:1040px;margin:0 auto">
-<span class="tape">note from me</span><h2 style="font-size:28px;font-weight:800;margin:14px 0 6px">Why I built it</h2>
+<h2 style="font-size:28px;font-weight:800;margin:14px 0 6px">Why I built it</h2>
 <p style="color:#C9B99A;line-height:1.7;font-size:15px">I built Crispy because downloading and playing Minecraft should be completely simple — 100% free with zero paywalls. Plus, it's community-driven: if there's a feature you want added to the launcher, just jump in and ask!</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px"><div class="fl-card" style="padding:18px"><div style="font-size:20px">🧀</div><h3 style="margin:8px 0 6px;font-size:16px;font-weight:700">Modrinth inside</h3><p style="color:#A89A86;font-size:13px;line-height:1.6">Install mods without leaving the launcher. Search, sort, add, and keep your modpacks tidy.</p></div><div class="fl-card" style="padding:18px"><div style="font-size:20px"><i class="fa-solid fa-boxes-stacked" style="color:#C97A3D"></i></div><h3 style="margin:8px 0 6px;font-size:16px;font-weight:700">Each world is its own box</h3><p style="color:#A89A86;font-size:13px;line-height:1.6">Version pinning, custom Java, separate installs, no more reinstalling everything just to test one mod.</p></div><div class="fl-card" style="padding:18px"><div style="font-size:20px"><i class="fa-solid fa-layer-group" style="color:#C97A3D"></i></div><h3 style="margin:8px 0 6px;font-size:16px;font-weight:700">Fabric / Forge / Quilt / NeoForge</h3><p style="color:#A89A86;font-size:13px;line-height:1.6">Pick your loader and stay focused on the build that actually runs on your machine.</p></div></div>
 <p style="color:#7A6B58;font-size:12px;margin-top:18px">Small Electron shell on purpose. Most of your RAM should go to Minecraft, not to me. Sign-in is Microsoft OAuth — tokens stay local to your account, and Java is managed per instance.</p>
@@ -127,11 +135,11 @@ footer{padding:24px 20px!important}
 <a id="card-linux" data-os="linux" href="https://github.com/FryedCheese/CrispyLauncher/releases/latest" class="dl fl-btn2" style="padding:16px;border-radius:8px;font-size:18px"><i class="fa-brands fa-linux" style="color:#C97A3D"></i> Linux<br><span style="font-size:13px">AppImage</span></a>
 <div class="fl-card" style="padding:16px"><b>Run the AppImage</b><pre style="margin-top:8px;background:#0F0B07;padding:10px;overflow:auto;font-size:12px">chmod +x Crispy-*.AppImage
 ./Crispy-*.AppImage</pre><button data-copy="chmod +x Crispy-*.AppImage" style="margin-top:10px;color:#C97A3D;font-weight:800;font-size:12px">Copy command</button></div>
-<div class="fl-card" style="padding:16px"><div style="font-size:11px;font-weight:800;color:#A89A86">VERSION</div><div style="margin-top:8px;font-size:18px;font-weight:800">Latest</div><p style="margin-top:8px;color:#A89A86;font-size:13px">Downloads come straight from GitHub releases.</p></div>
+<div class="fl-card" style="padding:16px"><div style="font-size:11px;font-weight:800;color:#A89A86">Version</div><div style="margin-top:8px;font-size:18px;font-weight:800">Latest</div><p style="margin-top:8px;color:#A89A86;font-size:13px">Downloads come straight from GitHub releases.</p></div>
 </div></div></section>
 
 <section id="faq" style="padding:48px 16px 64px;border-top:2px solid #35261A"><div style="max-width:1040px;margin:0 auto">
-<span class="stamp">FAQ</span><h2 style="font-size:30px;font-weight:800;margin-top:12px">Questions, answered.</h2><p style="color:#A89A86;font-size:13px;margin-top:8px">A few practical bits before you install.</p>
+<h2 style="font-size:30px;font-weight:800;margin-top:12px">FAQ</h2><p style="color:#A89A86;font-size:13px;margin-top:8px"></p>
 <div style="margin-top:24px;display:flex;flex-direction:column;gap:14px"><div class="faq-item fl-card" style="overflow:hidden"><button class="faq-q" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;text-align:left;cursor:pointer"><span style="font-weight:800">Does it run on Windows and Linux?</span><span class="chev" style="font-size:18px;color:#C97A3D">›</span></button><div class="faq-a"><div style="padding:0 20px 18px;color:#C9B99A;line-height:1.6">Yep. The launcher is built for both operating systems and can auto-manage Java per instance.</div></div></div><div class="faq-item fl-card" style="overflow:hidden"><button class="faq-q" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;text-align:left;cursor:pointer"><span style="font-weight:800">Can I add modpacks from Modrinth?</span><span class="chev" style="font-size:18px;color:#C97A3D">›</span></button><div class="faq-a"><div style="padding:0 20px 18px;color:#C9B99A;line-height:1.6">Yes. Search, install, and manage Modrinth packs directly from the launcher.</div></div></div><div class="faq-item fl-card" style="overflow:hidden"><button class="faq-q" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;text-align:left;cursor:pointer"><span style="font-weight:800">Is this a paid app?</span><span class="chev" style="font-size:18px;color:#C97A3D">›</span></button><div class="faq-a"><div style="padding:0 20px 18px;color:#C9B99A;line-height:1.6">No. It’s free to download and use, with no paywall or ad clutter.</div></div></div><div class="faq-item fl-card" style="overflow:hidden"><button class="faq-q" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;text-align:left;cursor:pointer"><span style="font-weight:800">Does it sign in with Microsoft?</span><span class="chev" style="font-size:18px;color:#C97A3D">›</span></button><div class="faq-a"><div style="padding:0 20px 18px;color:#C9B99A;line-height:1.6">Yes. Microsoft sign-in is used for the account flow, and tokens are handled locally by the app.</div></div></div><div class="faq-item fl-card" style="overflow:hidden"><button class="faq-q" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;text-align:left;cursor:pointer"><span style="font-weight:800">How does Java get installed?</span><span class="chev" style="font-size:18px;color:#C97A3D">›</span></button><div class="faq-a"><div style="padding:0 20px 18px;color:#C9B99A;line-height:1.6">Each instance can fetch the required Java version automatically so your installs stay consistent.</div></div></div><div class="faq-item fl-card" style="overflow:hidden"><button class="faq-q" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;text-align:left;cursor:pointer"><span style="font-weight:800">What if I want a different loader version?</span><span class="chev" style="font-size:18px;color:#C97A3D">›</span></button><div class="faq-a"><div style="padding:0 20px 18px;color:#C9B99A;line-height:1.6">You can create separate instances with different loader and runtime settings without affecting each other.</div></div></div></div></div></section>
 
 <footer style="border-top:2px solid #35261A;padding:28px 12px;background:#0F0B07;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:12px;color:#A89A86">
@@ -181,6 +189,45 @@ links.forEach(function(l){l.addEventListener('click',function(){
   window.addEventListener('scroll',spy,{passive:true});
   window.addEventListener('resize',spy);
   spy();
+})();
+</script>
+<canvas id="maze" aria-hidden="true" style="position:absolute;top:0;left:0;z-index:-1;pointer-events:none"></canvas>
+<script>
+(function(){
+  var c=document.getElementById('maze'),S=56;
+  var colors={top:'201,122,61',preview:'43,206,109',how:'200,75,35',download:'201,122,61',faq:'140,110,220'};
+  function draw(){
+    c.style.display='none';
+    var W=document.documentElement.clientWidth,H=document.documentElement.scrollHeight;
+    c.style.display='block';c.width=W;c.height=H;c.style.width=W+'px';c.style.height=H+'px';
+    var cols=Math.ceil(W/S),rows=Math.ceil(H/S),seen=new Uint8Array(cols*rows),open={},stack=[0],seed=7;
+    function rand(n){seed=(seed*16807)%2147483647;return seed%n}
+    seen[0]=1;
+    while(stack.length){
+      var i=stack[stack.length-1],x=i%cols,y=(i/cols)|0,n=[];
+      if(x>0&&!seen[i-1])n.push(i-1);
+      if(x<cols-1&&!seen[i+1])n.push(i+1);
+      if(y>0&&!seen[i-cols])n.push(i-cols);
+      if(y<rows-1&&!seen[i+cols])n.push(i+cols);
+      if(!n.length){stack.pop();continue}
+      var j=n[rand(n.length)];
+      open[Math.min(i,j)+(Math.abs(i-j)===1&&(j/cols|0)===y?'r':'d')]=1;
+      seen[j]=1;stack.push(j);
+    }
+    var g=c.getContext('2d');g.lineWidth=2;g.lineCap='round';
+    var parts=Object.keys(colors).map(function(id){return {id:id,y:document.getElementById(id).offsetTop}});
+    for(var k=0;k<cols*rows;k++){
+      var cx=k%cols,cy=(k/cols)|0,px=cx*S,py=cy*S,id='top';
+      parts.forEach(function(t){if(py+S/2>=t.y)id=t.id});
+      g.strokeStyle='rgba('+colors[id]+',.07)';g.beginPath();
+      if(!open[k+'r']){g.moveTo(px+S,py);g.lineTo(px+S,py+S)}
+      if(!open[k+'d']){g.moveTo(px,py+S);g.lineTo(px+S,py+S)}
+      g.stroke();
+    }
+  }
+  window.addEventListener('load',draw);
+  var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(draw,200)});
+  draw();
 })();
 </script>
 </body></html>
