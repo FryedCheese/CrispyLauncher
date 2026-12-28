@@ -46,5 +46,5 @@ If you would like to run or build Crispy Launcher locally from source, follow th
    cd crispyLauncher
 
 ### Downloads
-
+From update 0.4.9 on:
 [![Downloads](https://img.shields.io/github/downloads/FryedCheese/CrispyLauncher/total?label=downloads)](https://github.com/FryedCheese/CrispyLauncher/releases)
