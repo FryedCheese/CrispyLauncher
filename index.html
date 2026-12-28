@@ -209,5 +209,20 @@ fetch('https://api.github.com/repos/'+REPO+'/releases/latest',{headers:{Accept:'
   var cl=document.getElementById('card-linux'); if(cl&&app)cl.href=app.browser_download_url;
 }).catch(function(){if(tag)tag.textContent='Latest'});
 </script>
+<div id="dl-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#C97A3D;color:#140F09;font-weight:800;padding:12px 18px;border-radius:8px;box-shadow:3px 3px 0 #000;display:none;z-index:100;white-space:nowrap"></div>
 
+<script>
+var toast = document.getElementById('dl-toast'), toastTimer;
+['primary-download-btn','secondary-download-btn','card-win','card-linux','dl-win-link','dl-linux-link'].forEach(function(id){
+  var link = document.getElementById(id);
+  if (!link) return;
+  link.addEventListener('click', function(){
+    var isFile = link.href.indexOf('/releases/download/') !== -1;
+    toast.textContent = isFile ? '🧀 Downloading the latest file…' : '🧀 Opening the latest release…';
+    toast.style.display = 'block';
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.style.display = 'none'; }, 4000);
+  });
+});
+</script>
 </body></html>
