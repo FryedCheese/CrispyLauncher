@@ -29,20 +29,5 @@ You can get the latest pre-packaged installer directly from our official release
 
 ---
 
-## Development & Building
-
-If you would like to run or build Crispy Launcher locally from source, follow these steps:
-
-### Prerequisites
-* [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
-* `npm` or `yarn`
-
-### Quickstart
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Web-mc1/crispyLauncher.git](https://github.com/Web-mc1/crispyLauncher.git)
-   cd crispyLauncher
-
-### Downloads From update 0.4.9 on:
+### Downloads:
 [![Downloads](https://img.shields.io/github/downloads/FryedCheese/CrispyLauncher/total?label=downloads)](https://github.com/FryedCheese/CrispyLauncher/releases)
