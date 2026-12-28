@@ -1,33 +1,34 @@
 # Crispy Launcher
 
-> A lightweight, modern desktop Minecraft launcher built with Electron and Node.js.
+> A lightweight desktop Minecraft launcher built with Electron and Node.js.
 
-[![GitHub release](https://img.shields.io/github/v/release/Web-mc1/crispyLauncher?color=green&style=flat-square)](https://github.com/Web-mc1/crispyLauncher/releases/latest)
+[![GitHub release](https://img.shields.io/github/v/release/FryedCheese/CrispyLauncher?color=green&style=flat-square)](https://github.com/FryedCheese/CrispyLauncher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/FryedCheese/CrispyLauncher/total?label=downloads&style=flat-square)](https://github.com/FryedCheese/CrispyLauncher/releases)
 
-Crispy Launcher provides a fast, responsive, and seamless experience for launching Minecraft, managing game instances, and delivering smooth updates right to your desktop.
+Crispy Launcher lets you launch Minecraft, manage your instances and get launcher updates on your desktop.
 
 ---
 
 ## Features
 
-- **Fast & Lightweight:** Optimized Electron architecture for instant startup times.
-- **Modern UI:** Clean, custom dashboard interface designed with simplicity in mind.
-- **Auto-Updates:** Native support for seamlessly fetching the latest launcher releases directly from GitHub.
-- **Instance & Build Management:** Easily manage your game profiles and dependencies.
+- **Lightweight:** A small Electron shell, so more of your RAM goes to Minecraft.
+- **Simple interface:** A clean dashboard that's easy to find your way around.
+- **Auto-updates:** New launcher releases are fetched from GitHub.
+- **Instances:** Manage your game profiles and add mods from Modrinth.
 
 ---
 
-## Download & Installation
+## Download
 
-You can get the latest pre-packaged installer directly from our official releases page:
+[Download the latest release](https://github.com/FryedCheese/CrispyLauncher/releases/latest)
 
-[Download Latest Release](https://github.com/Web-mc1/crispy-launcher/releases/latest)
+### System requirements
 
-### System Requirements
-* **OS:** Windows 10 / 11 (64-bit) + Linux (appimage)
-* **Java:** Java 17 or higher (recommended for newer Minecraft versions)
+- **OS:** Windows 10/11 (64-bit) or Linux (AppImage)
+- **Java:** Installed automatically for each instance
 
 ---
 
-### Downloads:
-[![Downloads](https://img.shields.io/github/downloads/FryedCheese/CrispyLauncher/total?label=downloads)](https://github.com/FryedCheese/CrispyLauncher/releases)
+## Website
+
+98% of the website runs on Cloudflare.
