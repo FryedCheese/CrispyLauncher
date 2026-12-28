@@ -1,11 +1,11 @@
-# Crispy Launcher
+# Rindstone Launcher
 
 > A lightweight desktop Minecraft launcher built with Electron and Node.js.
 
-[![GitHub release](https://img.shields.io/github/v/release/FryedCheese/CrispyLauncher?color=green&style=flat-square)](https://github.com/FryedCheese/CrispyLauncher/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/FryedCheese/CrispyLauncher/total?label=downloads&style=flat-square)](https://github.com/FryedCheese/CrispyLauncher/releases)
+[![GitHub release](https://img.shields.io/github/v/release/FryedCheese/RindstoneLauncher?color=green&style=flat-square)](https://github.com/FryedCheese/RindstoneLauncher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/FryedCheese/RindstoneLauncher/total?label=downloads&style=flat-square)](https://github.com/FryedCheese/RindstoneLauncher/releases)
 
-Crispy Launcher lets you launch Minecraft, manage your instances and get launcher updates on your desktop.
+Rindstone Launcher lets you launch Minecraft, manage your instances and get launcher updates on your desktop.
 
 ---
 
@@ -20,7 +20,7 @@ Crispy Launcher lets you launch Minecraft, manage your instances and get launche
 
 ## Download
 
-[Download the latest release](https://github.com/FryedCheese/CrispyLauncher/releases/latest)
+[Download the latest release](https://github.com/FryedCheese/RindstoneLauncher/releases/latest)
 
 ### System requirements
 
