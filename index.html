@@ -48,8 +48,7 @@ body{padding-left:210px}
 .tab{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:6px;border:2px solid transparent;font-size:14px;font-weight:600;color:#C9B99A}
 .tab:hover{color:#F5EAD6}
 .tab.on{background:#2F2316;border-color:#3A2C1C;color:#C97A3D}
-.tabs section{display:none;min-height:calc(100vh - 110px);border:0!important;padding:40px 24px!important;scroll-margin-top:0}
-.tabs section.on{display:block}
+.tabs section{min-height:calc(100vh - 110px);border:0!important;padding:40px 24px!important;scroll-margin-top:0}
 h1{font-size:clamp(32px,4.5vw,44px)!important}
 section h2{font-size:26px!important}
 section p{font-size:15px!important;line-height:1.65}
@@ -65,7 +64,7 @@ body{padding:0 0 70px}
 #dl-toast{bottom:84px!important}
 }
 </style></head><body>
-<aside id="side"><div class="brand">🧀 <span>Crispy Launcher</span></div><nav><a class="tab" href="#top"><i class="fa-solid fa-house"></i><span>Home</span></a><a class="tab" href="#preview"><i class="fa-solid fa-display"></i><span>Preview</span></a><a class="tab" href="#how"><i class="fa-solid fa-circle-info"></i><span>About</span></a><a class="tab" href="#download"><i class="fa-solid fa-download"></i><span>Download</span></a><a class="tab" href="#faq"><i class="fa-solid fa-circle-question"></i><span>FAQ</span></a><a class="tab" href="https://discord.gg/5pjG7wVdNN" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span>Discord</span></a></nav></aside>
+<aside id="side"><div class="brand">🧀 <span>Crispy Launcher</span></div><nav><a class="tab" href="#top"><i class="fa-solid fa-house"></i><span>Home</span></a><a class="tab" href="#preview"><i class="fa-solid fa-display"></i><span>Preview</span></a><a class="tab" href="#how"><i class="fa-solid fa-circle-info"></i><span>About</span></a><a class="tab" href="#download"><i class="fa-solid fa-download"></i><span>Download</span></a><a class="tab" href="#faq"><i class="fa-solid fa-circle-question"></i><span>FAQ</span></a><a class="tab" href="https://discord.gg/bgW2nAw7rm" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span>Discord</span></a></nav></aside>
 
 <section id="top" style="position:relative;padding:56px 16px 64px">
 <div class="dot-grid" style="position:absolute;inset:0;opacity:.25;pointer-events:none"></div>
@@ -122,7 +121,7 @@ body{padding:0 0 70px}
 <footer style="border-top:2px solid #35261A;padding:28px 12px;background:#0F0B07;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:12px;color:#A89A86">
 <b style="color:#F5EAD6;font-size:16px">🧀 Crispy Launcher <span style="color:#7A6B58;font-size:12px">by FryedCheese</span></b>
 <span>Questions or business: <a href="mailto:etienne.gauchet.yt@gmail.com" style="color:#C97A3D">etienne.gauchet.yt@gmail.com</a></span>
-<span style="display:inline-flex;gap:14px;color:#C97A3D"><a href="#download">Download</a><a href="https://discord.gg/5pjG7wVdNN" target="_blank" rel="noopener">Discord</a></span></footer>
+<span style="display:inline-flex;gap:14px;color:#C97A3D"><a href="#download">Download</a><a href="https://discord.gg/bgW2nAw7rm" target="_blank" rel="noopener">Discord</a></span></footer>
 
 <div id="dl-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#C97A3D;color:#140F09;font-weight:800;padding:12px 18px;border-radius:8px;display:none;z-index:100;white-space:nowrap"></div>
 <script>
@@ -156,14 +155,16 @@ links.forEach(function(l){l.addEventListener('click',function(){
 <script>
 (function(){
   var ids=['top','preview','how','download','faq'];
-  function show(){
-    var id=location.hash.slice(1);if(ids.indexOf(id)<0)id='top';
-    ids.forEach(function(x){document.getElementById(x).classList.toggle('on',x===id)});
-    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.getAttribute('href')==='#'+id)});
-    window.scrollTo(0,0);
-  }
   document.body.classList.add('tabs');
-  window.addEventListener('hashchange',show);show();
+  function spy(){
+    var id='top';
+    ids.forEach(function(x){if(document.getElementById(x).getBoundingClientRect().top<window.innerHeight*0.4)id=x});
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)id='faq';
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.getAttribute('href')==='#'+id)});
+  }
+  window.addEventListener('scroll',spy,{passive:true});
+  window.addEventListener('resize',spy);
+  spy();
 })();
 </script>
 </body></html>
