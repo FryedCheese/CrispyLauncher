@@ -40,13 +40,32 @@ section{padding:48px 16px!important}
 #preview>div>div>div:first-child{display:none!important}
 #dl-toast{white-space:normal!important;width:max-content;max-width:90vw}
 }
+
+body{padding-left:210px}
+#side{position:fixed;top:0;bottom:0;left:0;width:210px;background:#0F0B07;border-right:2px solid #35261A;padding:20px 12px;z-index:60}
+.brand{font-weight:800;font-size:16px;padding:0 10px 18px}
+#side nav{display:flex;flex-direction:column;gap:4px}
+.tab{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:6px;border:2px solid transparent;font-size:14px;font-weight:600;color:#C9B99A}
+.tab:hover{color:#F5EAD6}
+.tab.on{background:#2F2316;border-color:#3A2C1C;color:#C97A3D}
+.tabs section{display:none;min-height:calc(100vh - 110px);border:0!important;padding:40px 24px!important;scroll-margin-top:0}
+.tabs section.on{display:block}
+h1{font-size:clamp(32px,4.5vw,44px)!important}
+section h2{font-size:26px!important}
+section p{font-size:15px!important;line-height:1.65}
+#top .dl,#top a[href="#preview"]{font-size:15px!important}
+#download .dl{font-size:17px!important}
+#top span.dl,#top div>a.dl:not(.fl-btn):not(.fl-btn2){font-size:13px!important}
+@media(max-width:760px){
+body{padding:0 0 70px}
+#side{top:auto;right:0;width:auto;border:0;border-top:2px solid #35261A;padding:6px}
+.brand{display:none}
+#side nav{flex-direction:row;justify-content:space-around}
+.tab{flex-direction:column;gap:3px;padding:6px;font-size:11px}
+#dl-toast{bottom:84px!important}
+}
 </style></head><body>
-<header style="position:sticky;top:0;z-index:50;background:#0F0B07;border-bottom:2px solid #35261A">
-<div style="padding:0 12px;height:64px;display:flex;align-items:center;justify-content:space-between">
-<a href="#" style="display:flex;align-items:center;gap:10px"><span style="font-size:28px">🧀</span><span><span style="font-weight:800;font-size:18px">Crispy Launcher</span><br><span style="font-size:11px;color:#A89A86">by FryedCheese</span></span></a>
-<nav class="hidden md:flex" style="gap:18px;font-size:14px;color:#C9B99A"><a href="#how">What it does</a><a href="#preview">Preview</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
-<a href="#download" class="fl-btn" style="padding:8px 14px;border-radius:6px;font-size:14px"><i class="fa-solid fa-download" style=""></i> Download</a>
-</div></header>
+<aside id="side"><div class="brand">🧀 <span>Crispy Launcher</span></div><nav><a class="tab" href="#top"><i class="fa-solid fa-house"></i><span>Home</span></a><a class="tab" href="#preview"><i class="fa-solid fa-display"></i><span>Preview</span></a><a class="tab" href="#how"><i class="fa-solid fa-circle-info"></i><span>About</span></a><a class="tab" href="#download"><i class="fa-solid fa-download"></i><span>Download</span></a><a class="tab" href="#faq"><i class="fa-solid fa-circle-question"></i><span>FAQ</span></a><a class="tab" href="https://discord.gg/5pjG7wVdNN" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span>Discord</span></a></nav></aside>
 
 <section id="top" style="position:relative;padding:56px 16px 64px">
 <div class="dot-grid" style="position:absolute;inset:0;opacity:.25;pointer-events:none"></div>
@@ -133,5 +152,18 @@ links.forEach(function(l){l.addEventListener('click',function(){
   toast.style.display='block';clearTimeout(timer);
   timer=setTimeout(function(){toast.style.display='none'},4000);
 })});
+</script>
+<script>
+(function(){
+  var ids=['top','preview','how','download','faq'];
+  function show(){
+    var id=location.hash.slice(1);if(ids.indexOf(id)<0)id='top';
+    ids.forEach(function(x){document.getElementById(x).classList.toggle('on',x===id)});
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.getAttribute('href')==='#'+id)});
+    window.scrollTo(0,0);
+  }
+  document.body.classList.add('tabs');
+  window.addEventListener('hashchange',show);show();
+})();
 </script>
 </body></html>
