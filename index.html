@@ -76,6 +76,9 @@ radial-gradient(ellipse 50% 45% at 100% 100%,rgba(179,58,18,.22),transparent 70%
 .tabs #preview{background:linear-gradient(180deg,transparent,rgba(43,206,109,.09) 50%,transparent)!important}
 .tabs #how{background:linear-gradient(180deg,transparent,rgba(179,58,18,.16) 50%,transparent)!important}
 .tabs #faq{background:linear-gradient(180deg,transparent,rgba(120,90,200,.12) 50%,transparent)!important}
+.tabs section{min-height:0!important;padding:32px 24px!important}
+.tabs #top{padding:64px 24px 40px!important}
+footer{padding:24px 20px!important}
 </style></head><body>
 <aside id="side"><div class="brand">🧀 <span>Crispy Launcher</span></div><nav><a class="tab" href="#top"><i class="fa-solid fa-house"></i><span>Home</span></a><a class="tab" href="#preview"><i class="fa-solid fa-display"></i><span>Preview</span></a><a class="tab" href="#how"><i class="fa-solid fa-circle-info"></i><span>About</span></a><a class="tab" href="#download"><i class="fa-solid fa-download"></i><span>Download</span></a><a class="tab" href="#faq"><i class="fa-solid fa-circle-question"></i><span>FAQ</span></a><a class="tab" href="https://discord.gg/bgW2nAw7rm" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span>Discord</span></a></nav></aside>
 
@@ -171,7 +174,7 @@ links.forEach(function(l){l.addEventListener('click',function(){
   document.body.classList.add('tabs');
   function spy(){
     var id='top';
-    ids.forEach(function(x){if(document.getElementById(x).getBoundingClientRect().top<window.innerHeight*0.4)id=x});
+    ids.forEach(function(x){if(document.getElementById(x).getBoundingClientRect().top<window.innerHeight*0.25)id=x});
     if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)id='faq';
     document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.getAttribute('href')==='#'+id)});
   }
