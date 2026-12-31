@@ -24,7 +24,7 @@ Rindstone Launcher lets you launch Minecraft, manage your instances and get laun
 
 ### System requirements
 
-- **OS:** Windows 10/11 (64-bit) or Linux (AppImage)
+- **OS:** Windows 10/11 (64-bit), Linux (AppImage), and Mac (.zip)
 - **Java:** Installed automatically for each instance
 
 ---
